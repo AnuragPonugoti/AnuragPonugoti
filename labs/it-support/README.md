@@ -32,3 +32,8 @@ A failed ping alone does not prove a host is offline. Record the results before 
 - Resolution or escalation:
 
 Use simulated incidents or anonymised examples only. No real customer or employer data.
+
+## Practice resources
+
+- [Windows diagnostic PowerShell helper](windows-diagnostics.ps1) — draft, read-only, not yet tested.
+- [Service desk practice scenarios](scenarios.md) — fictional exercises.
