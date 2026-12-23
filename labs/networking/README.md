@@ -1,0 +1,35 @@
+# Network infrastructure lab
+
+**Status: Planned — implementation and validation pending.**
+
+## Objective
+Build a small simulated office network with separate staff and guest VLANs, then verify connectivity and isolation.
+
+## Environment
+Cisco Packet Tracer or equivalent simulator; no production network required.
+
+## Proposed addressing
+
+| Segment | VLAN | Subnet | Gateway |
+|---|---:|---|---|
+| Staff | 10 | 192.168.10.0/24 | 192.168.10.1 |
+| Guest | 20 | 192.168.20.0/24 | 192.168.20.1 |
+
+## Implementation checklist
+- [ ] Build a router, switch and two client groups.
+- [ ] Configure access ports and an 802.1Q trunk.
+- [ ] Configure gateway interfaces and DHCP.
+- [ ] Apply a policy preventing guest access to staff devices.
+- [ ] Record addressing, configuration and test results.
+
+## Acceptance tests
+
+| Test | Expected result | Observed |
+|---|---|---|
+| Staff client reaches staff gateway | Pass | Pending |
+| Guest client reaches guest gateway | Pass | Pending |
+| Guest client reaches staff client | Blocked | Pending |
+| Clients obtain intended DHCP leases | Pass | Pending |
+
+## Evidence
+Add topology screenshots, sanitised configurations and troubleshooting notes after completing the lab. Never publish real credentials or workplace network details.
