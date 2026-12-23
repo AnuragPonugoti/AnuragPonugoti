@@ -33,3 +33,7 @@ Cisco Packet Tracer or equivalent simulator; no production network required.
 
 ## Evidence
 Add topology screenshots, sanitised configurations and troubleshooting notes after completing the lab. Never publish real credentials or workplace network details.
+
+## Proposed topology
+
+![Proposed network topology](topology.svg)
