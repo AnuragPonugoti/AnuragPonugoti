@@ -1,8 +1,6 @@
 <div align="center">
 
-# Anurag Ponugoti
-
-**Information Technology · Networking · Infrastructure**
+![Anurag Ponugoti — IT Support, Networking and Infrastructure](assets/banner.svg)
 
 Melbourne, Australia
 
@@ -48,9 +46,9 @@ This portfolio is being developed around hands-on labs and reproducible technica
 | :--- | :--- |
 | [Network infrastructure lab](labs/networking/README.md) | VLANs, addressing and connectivity testing |
 | [IT support knowledge base](labs/it-support/README.md) | Troubleshooting workflows and incident documentation |
-| Windows and Linux administration lab | Virtualisation, users and permissions |
-| Defensive security lab | Log analysis and security fundamentals |
-| Cloud infrastructure lab | AWS networking and access management |
+| [Windows and Linux administration lab](labs/systems/README.md) | Virtualisation, users and permissions |
+| [Defensive security lab](labs/security/README.md) | Log analysis and security fundamentals |
+| [Cloud infrastructure lab](labs/cloud/README.md) | AWS networking and access management |
 
 [Browse the portfolio workspace](labs/README.md).
 
