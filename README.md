@@ -46,11 +46,13 @@ This portfolio is being developed around hands-on labs and reproducible technica
 
 | Planned project | Focus |
 | :--- | :--- |
-| Network infrastructure lab | VLANs, addressing and connectivity testing |
-| IT support knowledge base | Troubleshooting workflows and incident documentation |
+| [Network infrastructure lab](labs/networking/README.md) | VLANs, addressing and connectivity testing |
+| [IT support knowledge base](labs/it-support/README.md) | Troubleshooting workflows and incident documentation |
 | Windows and Linux administration lab | Virtualisation, users and permissions |
 | Defensive security lab | Log analysis and security fundamentals |
 | Cloud infrastructure lab | AWS networking and access management |
+
+[Browse the portfolio workspace](labs/README.md).
 
 Each published lab will include its objectives, setup, configuration, validation and lessons learned.
 
