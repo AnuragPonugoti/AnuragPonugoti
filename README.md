@@ -44,11 +44,11 @@ This portfolio is being developed around hands-on labs and reproducible technica
 
 | Planned project | Focus |
 | :--- | :--- |
-| [Network infrastructure lab](labs/networking/README.md) | VLANs, addressing and connectivity testing |
-| [IT support knowledge base](labs/it-support/README.md) | Troubleshooting workflows and incident documentation |
-| [Windows and Linux administration lab](labs/systems/README.md) | Virtualisation, users and permissions |
-| [Defensive security lab](labs/security/README.md) | Log analysis and security fundamentals |
-| [Cloud infrastructure lab](labs/cloud/README.md) | AWS networking and access management |
+| [Network infrastructure lab](https://github.com/AnuragPonugoti/network-infrastructure-lab) | VLANs, addressing and connectivity testing |
+| [IT support knowledge base](https://github.com/AnuragPonugoti/it-support-toolkit) | Troubleshooting workflows and incident documentation |
+| [Windows and Linux administration lab](https://github.com/AnuragPonugoti/systems-administration-lab) | Virtualisation, users and permissions |
+| [Defensive security lab](https://github.com/AnuragPonugoti/cybersecurity-lab) | Log analysis and security fundamentals |
+| [Cloud infrastructure lab](https://github.com/AnuragPonugoti/aws-cloud-infrastructure) | AWS networking and access management |
 
 [Browse the portfolio workspace](labs/README.md).
 
